@@ -1,7 +1,10 @@
 <div align="center">
 
-<!-- Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1A2E,50:1E3A5F,100:00BFFF&height=200&section=header&text=Class%20Training&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Systems%20Programming%20%7C%20C%20%7C%20C%2B%2B%20%7C%20TCP%2FIP%20Networking&descAlignY=58&descSize=18&animation=fadeIn" alt="Class Training Banner" width="100%"/>
+# Systems Programming
+
+**Linux** · C · Modern C++ · TCP/IP
+
+[Boot to Kernel](https://github.com/nilprajapati97/02_Boot2Kernel) · [Design Decode](https://github.com/nilprajapati97/01_DesignDecode) · [Systems Programming](https://github.com/nilprajapati97/11_Class_Training)
 
 </div>
 
@@ -16,6 +19,10 @@
 
 ---
 
+## Choose a starting point
+
+[Linux system programming](00_Linux_SysProg/) · [C exercises](01_ProgrammingInC/) · [C++ constructors](02_ProgrammingInCPP/Practice/03_Constructors/01_Default.cpp) · [TCP client and server](03_TCP_IP/client_server/)
+
 ## 🎯 About This Repository
 
 > A **structured, hands-on curriculum** for mastering systems programming — from C fundamentals and modern C++ to POSIX socket networking. Each module pairs theory with working code examples, interview prep, and deep-dive explorations.
@@ -25,7 +32,8 @@
 ## 🗂️ Repository Structure
 
 ```
-00_Class_Training/
+11_Class_Training/
+├── 00_Linux_SysProg/          # Linux system programming notes and exercises
 ├── 01_ProgrammingInC/          # C language fundamentals
 │   ├── Class/                  # Topic-based lessons with exercises
 │   ├── CodeOptimization/       # Bit ops, string algorithms, reverse algos
@@ -139,20 +147,22 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/00_Class_Training.git
-cd 00_Class_Training
+git clone https://github.com/nilprajapati97/11_Class_Training.git
+cd 11_Class_Training
 
 # Compile a C example (e.g., array separation exercise)
-gcc -Wall -o arraysep \
+gcc -std=gnu89 -Wall -o arraysep \
     01_ProgrammingInC/Class/AsArrays/ArraySeparation/Arraysep.c
 
 # Compile a C++ example (e.g., constructors module)
 g++ -std=c++17 -Wall -o constructors \
     02_ProgrammingInCPP/Practice/03_Constructors/01_Default.cpp
 
+./constructors
+
 # Build and run the TCP server/client example
-gcc -o server 03_TCP_IP/client_server/server.c
-gcc -o client 03_TCP_IP/client_server/client.c
+gcc -std=gnu89 -o server 03_TCP_IP/client_server/server.c
+gcc -std=gnu89 -o client 03_TCP_IP/client_server/client.c
 ./server &   # start server in background
 ./client     # connect with client
 ```
