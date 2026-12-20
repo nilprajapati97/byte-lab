@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1A2E,50:1E3A5F,100:00BFFF&height=200&section=header&text=Class%20Training&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Systems%20Programming%20%7C%20C%20%7C%20C%2B%2B%20%7C%20TCP%2FIP%20Networking&descAlignY=58&descSize=18&animation=fadeIn" alt="Class Training Banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1A2E,50:1E3A5F,100:00BFFF&height=200&section=header&text=Byte%20Lab&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Systems%20Programming%20%7C%20C%20%7C%20C%2B%2B%20%7C%20TCP%2FIP%20Networking&descAlignY=58&descSize=18&animation=fadeIn" alt="Byte Lab Banner" width="100%"/>
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ---
 
-[Boot2Kernel](https://github.com/nilprajapati97/02_Boot2Kernel) · [DesignDecode](https://github.com/nilprajapati97/01_DesignDecode) · [Systems Programming](https://github.com/nilprajapati97/11_Class_Training)
+[Boot to Kernel](https://github.com/nilprajapati97/boot-to-kernel) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
 
 ## 🎯 About This Repository
 
@@ -27,7 +27,7 @@
 ## 🗂️ Repository Structure
 
 ```
-11_Class_Training/
+byte-lab/
 ├── 01_ProgrammingInC/          # C language fundamentals
 │   ├── Class/                  # Topic-based lessons with exercises
 │   ├── CodeOptimization/       # Bit ops, string algorithms, reverse algos
@@ -141,8 +141,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/11_Class_Training.git
-cd 11_Class_Training
+git clone https://github.com/nilprajapati97/byte-lab.git
+cd byte-lab
 
 # Compile a C example (e.g., array separation exercise)
 gcc -Wall -o arraysep \
