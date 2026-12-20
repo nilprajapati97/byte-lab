@@ -16,6 +16,8 @@
 
 ---
 
+[Boot2Kernel](https://github.com/nilprajapati97/02_Boot2Kernel) · [DesignDecode](https://github.com/nilprajapati97/01_DesignDecode) · [Systems Programming](https://github.com/nilprajapati97/11_Class_Training)
+
 ## 🎯 About This Repository
 
 > A **structured, hands-on curriculum** for mastering systems programming — from C fundamentals and modern C++ to POSIX socket networking. Each module pairs theory with working code examples, interview prep, and deep-dive explorations.
@@ -25,7 +27,7 @@
 ## 🗂️ Repository Structure
 
 ```
-00_Class_Training/
+11_Class_Training/
 ├── 01_ProgrammingInC/          # C language fundamentals
 │   ├── Class/                  # Topic-based lessons with exercises
 │   ├── CodeOptimization/       # Bit ops, string algorithms, reverse algos
@@ -139,8 +141,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/00_Class_Training.git
-cd 00_Class_Training
+git clone https://github.com/<your-username>/11_Class_Training.git
+cd 11_Class_Training
 
 # Compile a C example (e.g., array separation exercise)
 gcc -Wall -o arraysep \
