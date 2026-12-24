@@ -16,7 +16,7 @@
 
 ---
 
-[Boot to Kernel](https://github.com/nilprajapati97/boot-to-kernel) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
+[Embedded Linux Handbook](https://github.com/nilprajapati97/embedded-linux-handbook) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
 
 ## 🎯 About This Repository
 
