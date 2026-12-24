@@ -1,33 +1,35 @@
 <div align="center">
 
-<!-- Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1A2E,50:1E3A5F,100:00BFFF&height=200&section=header&text=Byte%20Lab&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Systems%20Programming%20%7C%20C%20%7C%20C%2B%2B%20%7C%20TCP%2FIP%20Networking&descAlignY=58&descSize=18&animation=fadeIn" alt="Byte Lab Banner" width="100%"/>
+![Byte Lab — Linux Systems Programming Handbook](assets/engineering-banner.svg)
+
+**Linux Systems Programming Handbook**
+
+[Start here](#start-here) · [Repository structure](#repository-structure) · [Curriculum](#curriculum-overview) · [Quick start](#quick-start)
 
 </div>
 
-<div align="center">
+## Start here
 
-[![Language](https://img.shields.io/badge/Language-C%20%2F%20C%2B%2B-blue?style=for-the-badge&logo=c&logoColor=white)](https://en.cppreference.com/)
-[![Networking](https://img.shields.io/badge/Networking-TCP%2FIP-32CD32?style=for-the-badge&logo=cisco&logoColor=white)](03_TCP_IP/README.md)
-[![Standard](https://img.shields.io/badge/C%2B%2B-14%20%7C%2017%20%7C%2020-FF8C00?style=for-the-badge&logo=cplusplus&logoColor=white)](02_ProgrammingInCPP/Version/README.md)
-[![Topics](https://img.shields.io/badge/Topics-50%2B-6A5ACD?style=for-the-badge&logo=bookstack&logoColor=white)](#-curriculum-overview)
-
-</div>
-
----
+| Track | Focus |
+| :--- | :--- |
+| [Linux systems programming](00_Linux_SysProg/) | Linux APIs and system-level programming practice |
+| [C programming](01_ProgrammingInC/) | Pointers, memory, bitwise operations, data structures |
+| [Modern C++](02_ProgrammingInCPP/) | OOP, STL, concurrency, templates and language versions |
+| [POSIX networking](03_TCP_IP/) | TCP/UDP sockets and client-server programs |
 
 [Embedded Linux Handbook](https://github.com/nilprajapati97/embedded-linux-handbook) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
 
-## 🎯 About This Repository
+## About
 
-> A **structured, hands-on curriculum** for mastering systems programming — from C fundamentals and modern C++ to POSIX socket networking. Each module pairs theory with working code examples, interview prep, and deep-dive explorations.
+> A **structured, hands-on curriculum** for mastering systems programming — from C fundamentals and modern C++ to POSIX socket networking. Each module pairs theory with code examples, interview prep, and deep-dive explorations.
 
 ---
 
-## 🗂️ Repository Structure
+## Repository structure
 
 ```
 byte-lab/
+├── 00_Linux_SysProg/            # Linux systems programming
 ├── 01_ProgrammingInC/          # C language fundamentals
 │   ├── Class/                  # Topic-based lessons with exercises
 │   ├── CodeOptimization/       # Bit ops, string algorithms, reverse algos
@@ -51,7 +53,7 @@ byte-lab/
 
 ---
 
-## 📚 Curriculum Overview
+## Curriculum overview
 
 ### 🔵 [Programming in C](01_ProgrammingInC/README.md)
 
@@ -137,7 +139,7 @@ byte-lab/
 
 ---
 
-## 🚀 Quick Start
+## Quick start
 
 ```bash
 # Clone the repository
