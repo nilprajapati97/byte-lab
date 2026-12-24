@@ -12,10 +12,10 @@
 
 | Track | Focus |
 | :--- | :--- |
-| [Linux systems programming](00_Linux_SysProg/) | Linux APIs and system-level programming practice |
-| [C programming](01_ProgrammingInC/) | Pointers, memory, bitwise operations, data structures |
-| [Modern C++](02_ProgrammingInCPP/) | OOP, STL, concurrency, templates and language versions |
-| [POSIX networking](03_TCP_IP/) | TCP/UDP sockets and client-server programs |
+| [Linux systems programming](00-linux-systems-programming/) | Linux APIs and system-level programming practice |
+| [C programming](01-c-programming/) | Pointers, memory, bitwise operations, data structures |
+| [Modern C++](02-cpp-programming/) | OOP, STL, concurrency, templates and language versions |
+| [POSIX networking](03-tcp-ip/) | TCP/UDP sockets and client-server programs |
 
 [Embedded Linux Handbook](https://github.com/nilprajapati97/embedded-linux-handbook) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
 
@@ -29,15 +29,15 @@
 
 ```
 byte-lab/
-├── 00_Linux_SysProg/            # Linux systems programming
-├── 01_ProgrammingInC/          # C language fundamentals
+├── 00-linux-systems-programming/            # Linux systems programming
+├── 01-c-programming/          # C language fundamentals
 │   ├── Class/                  # Topic-based lessons with exercises
 │   ├── CodeOptimization/       # Bit ops, string algorithms, reverse algos
 │   ├── Explore/                # Linked list variants & advanced data structures
 │   ├── Practice/               # Assignment-style practice programs
 │   └── Topics/                 # Function pointers, macros, memory layout
 │
-├── 02_ProgrammingInCPP/        # Modern C++ (C++14/17/20)
+├── 02-cpp-programming/        # Modern C++ (C++14/17/20)
 │   ├── Class/                  # OOP, templates, virtual functions, namespaces
 │   ├── Explore/                # Advanced feature exploration
 │   ├── InDepth/                # Deep-dives into complex concepts
@@ -45,42 +45,42 @@ byte-lab/
 │   ├── Practice/               # 19 structured modules (basics → STL → patterns)
 │   └── Version/                # C++14 / C++17 / C++20 feature showcase
 │
-├── 03_TCP_IP/                  # POSIX socket programming
+├── 03-tcp-ip/                  # POSIX socket programming
 │   └── client_server/          # TCP, UDP, TFTP, multi-client, database servers
 │
-└── profile/                    # GitHub profile & portfolio
+└── 04-portfolio/                    # GitHub profile & portfolio
 ```
 
 ---
 
 ## Curriculum overview
 
-### 🔵 [Programming in C](01_ProgrammingInC/README.md)
+### 🔵 [Programming in C](01-c-programming/README.md)
 
 > Foundation-first approach to the C language — every concept is reinforced with real code.
 
 | Module | Topics Covered |
 |:---|:---|
-| **[Class](01_ProgrammingInC/Class/README.md)** | Arrays, pointers, strings, files, bitwise ops, linked lists, recursion, type casting, control flow, patterns |
-| **[Code Optimization](01_ProgrammingInC/CodeOptimization/README.md)** | Counting set bits, reversing bits, string operations, ADC register reads |
-| **[Explore](01_ProgrammingInC/Explore/README.md)** | Singly/doubly linked lists, circular lists, advanced data structures |
-| **[Practice](01_ProgrammingInC/Practice/README.md)** | Problem-solving assignments — from basics to mini-projects |
-| **[Topics](01_ProgrammingInC/Topics/README.md)** | Function pointers, conditional compilation (`#ifdef`), C memory model & code layout |
+| **[Class](01-c-programming/Class/README.md)** | Arrays, pointers, strings, files, bitwise ops, linked lists, recursion, type casting, control flow, patterns |
+| **[Code Optimization](01-c-programming/CodeOptimization/README.md)** | Counting set bits, reversing bits, string operations, ADC register reads |
+| **[Explore](01-c-programming/Explore/README.md)** | Singly/doubly linked lists, circular lists, advanced data structures |
+| **[Practice](01-c-programming/Practice/README.md)** | Problem-solving assignments — from basics to mini-projects |
+| **[Topics](01-c-programming/Topics/README.md)** | Function pointers, conditional compilation (`#ifdef`), C memory model & code layout |
 
 ---
 
-### 🟠 [Programming in C++](02_ProgrammingInCPP/README.md)
+### 🟠 [Programming in C++](02-cpp-programming/README.md)
 
 > Modern C++ across all major standards — OOP to concurrency to design patterns.
 
 | Module | Topics Covered |
 |:---|:---|
-| **[Class](02_ProgrammingInCPP/Class/README.md)** | Classes, inheritance, virtual functions, operator overloading, templates, namespaces, static, mutable |
-| **[Practice](02_ProgrammingInCPP/Practice/README.md)** | 19 modules: Basics → Constructors → Operator Overloading → Virtual → Threading → Smart Pointers → STL → Design Patterns → Templates → Strings |
-| **[Version](02_ProgrammingInCPP/Version/README.md)** | C++14 features, C++17 additions, C++20 concepts & ranges |
-| **[InDepth](02_ProgrammingInCPP/InDepth/README.md)** | Advanced internals and nuanced language behavior |
-| **[Interviews](02_ProgrammingInCPP/Interviews/README.md)** | Curated interview problems with idiomatic C++ solutions |
-| **[Explore](02_ProgrammingInCPP/Explore/README.md)** | Experimental programs exploring edge cases and new features |
+| **[Class](02-cpp-programming/Class/README.md)** | Classes, inheritance, virtual functions, operator overloading, templates, namespaces, static, mutable |
+| **[Practice](02-cpp-programming/Practice/README.md)** | 19 modules: Basics → Constructors → Operator Overloading → Virtual → Threading → Smart Pointers → STL → Design Patterns → Templates → Strings |
+| **[Version](02-cpp-programming/Version/README.md)** | C++14 features, C++17 additions, C++20 concepts & ranges |
+| **[InDepth](02-cpp-programming/InDepth/README.md)** | Advanced internals and nuanced language behavior |
+| **[Interviews](02-cpp-programming/Interviews/README.md)** | Curated interview problems with idiomatic C++ solutions |
+| **[Explore](02-cpp-programming/Explore/README.md)** | Experimental programs exploring edge cases and new features |
 
 <details>
 <summary><b>📋 Practice Module Breakdown (click to expand)</b></summary>
@@ -111,13 +111,13 @@ byte-lab/
 
 ---
 
-### 🌐 [TCP/IP Networking](03_TCP_IP/README.md)
+### 🌐 [TCP/IP Networking](03-tcp-ip/README.md)
 
 > Hands-on POSIX socket programming — build real clients and servers from scratch.
 
 | Module | What You'll Build |
 |:---|:---|
-| **[client_server](03_TCP_IP/client_server/README.md)** | TCP client & server, UDP client & server, TFTP implementation, multi-client `select()`-based server, database server, command-line socket tools |
+| **[client_server](03-tcp-ip/client_server/README.md)** | TCP client & server, UDP client & server, TFTP implementation, multi-client `select()`-based server, database server, command-line socket tools |
 
 **Key concepts:** `socket()` · `bind()` · `listen()` · `accept()` · `connect()` · `select()` · TCP vs UDP · TFTP protocol · concurrent server design
 
@@ -148,15 +148,15 @@ cd byte-lab
 
 # Compile a C example (e.g., array separation exercise)
 gcc -Wall -o arraysep \
-    01_ProgrammingInC/Class/AsArrays/ArraySeparation/Arraysep.c
+    01-c-programming/Class/AsArrays/ArraySeparation/Arraysep.c
 
 # Compile a C++ example (e.g., constructors module)
 g++ -std=c++17 -Wall -o constructors \
-    02_ProgrammingInCPP/Practice/03_Constructors/01_Default.cpp
+    02-cpp-programming/Practice/03_Constructors/01_Default.cpp
 
 # Build and run the TCP server/client example
-gcc -o server 03_TCP_IP/client_server/server.c
-gcc -o client 03_TCP_IP/client_server/client.c
+gcc -o server 03-tcp-ip/client_server/server.c
+gcc -o client 03-tcp-ip/client_server/client.c
 ./server &   # start server in background
 ./client     # connect with client
 ```
